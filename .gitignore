@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode and Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local Environment Variables
+.env
+.flaskenv
+
+# Log files
+*.log
+
+# Temporary Design Assets
+dashboard_screenshot.png
+modal_screenshot.png
+
+# OS-specific files
+.DS_Store
+Thumbs.db
